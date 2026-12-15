@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Send Harry a message or find his contact details.">
+  <title>Contact | Harry - Videographer and Editor</title>
+
+  <!-- Google Fonts: Archivo Black (headings) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- One external stylesheet shared by every page -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Shared header + navigation (same on all pages) ===== -->
+  <header class="site-header">
+    <a class="logo chrome-text" href="index.html">HARRY</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1 class="chrome-text">Contact</h1>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+
+        <!-- Contact form (action="#" until you connect a form service) -->
+        <section>
+          <h2>Send a message</h2>
+          <form action="#" method="post">
+            <div>
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+              <label for="topic">What do you need?</label>
+              <select id="topic" name="topic">
+                <option value="videography">Videography</option>
+                <option value="editing">Video editing</option>
+                <option value="wedding">Wedding film</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button class="btn" type="submit">Send message</button>
+          </form>
+        </section>
+
+        <!-- Contact details -->
+        <aside>
+          <h2>Details</h2>
+          <address>
+            <p><strong>Address</strong>Babag, Dagohoy, Bohol, Philippines</p>
+            <p><strong>Email</strong><a href="mailto:harry@harryfilms.example">harry@harryfilms.example</a></p>
+            <p><strong>Phone</strong><a href="tel:+639000000000">+63 900 000 0000</a></p>
+          </address>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Shared footer (same on all pages) ===== -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Harry. All rights reserved.</p>
+    <p><a href="contact.html">harry@harryfilms.example</a></p>
+  </footer>
+
+</body>
+</html>

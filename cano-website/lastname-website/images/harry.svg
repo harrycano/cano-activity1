@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460">
+<defs>
+<radialGradient id="skin" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbd9c0"/><stop offset="0.7" stop-color="#eaa982"/><stop offset="1" stop-color="#c98260"/></radialGradient>
+<linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3022"/><stop offset="1" stop-color="#1c0f08"/></linearGradient>
+<linearGradient id="phone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a46"/><stop offset="1" stop-color="#0d0d12"/></linearGradient>
+<radialGradient id="iris" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#6f8a4e"/><stop offset="1" stop-color="#1f2d12"/></radialGradient>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d81b7a"/><stop offset="1" stop-color="#5b2fd1"/></linearGradient>
+</defs>
+<!-- face -->
+<path d="M95 200c0-95 45-150 105-150s105 55 105 150c0 90-45 160-105 160S95 290 95 200Z" fill="url(#skin)"/>
+<!-- ears -->
+<ellipse cx="92" cy="225" rx="12" ry="24" fill="#e09a76"/><ellipse cx="308" cy="225" rx="12" ry="24" fill="#e09a76"/>
+<!-- short hair -->
+<path d="M92 190C85 90 140 20 205 24c70 4 118 66 103 166-8-45-30-70-60-80-35 22-95 25-130-5-15 20-22 55-26 85Z" fill="url(#hair)"/>
+<path d="M140 60c25-18 60-22 95-10" stroke="#8a6040" stroke-width="5" fill="none" opacity=".6" stroke-linecap="round"/>
+<!-- brows -->
+<path d="M136 172q24-12 48-4" stroke="#2a170c" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M216 168q24-8 48 4" stroke="#2a170c" stroke-width="7" fill="none" stroke-linecap="round"/>
+<!-- eyes -->
+<ellipse cx="160" cy="205" rx="21" ry="14" fill="#fff"/><ellipse cx="240" cy="205" rx="21" ry="14" fill="#fff"/>
+<circle cx="165" cy="205" r="11" fill="url(#iris)"/><circle cx="245" cy="205" r="11" fill="url(#iris)"/>
+<circle cx="165" cy="205" r="5" fill="#0c0804"/><circle cx="245" cy="205" r="5" fill="#0c0804"/>
+<circle cx="169" cy="200" r="3.5" fill="#fff"/><circle cx="249" cy="200" r="3.5" fill="#fff"/>
+<path d="M137 201q23-18 46 0" stroke="#1c0f08" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M217 201q23-18 46 0" stroke="#1c0f08" stroke-width="5" fill="none" stroke-linecap="round"/>
+<!-- nose, cheeks, smile, light stubble -->
+<path d="M198 225q6 26-6 34q10 6 22 0" stroke="#b97555" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="138" cy="262" r="20" fill="#e8806a" opacity=".25"/><circle cx="262" cy="262" r="20" fill="#e8806a" opacity=".25"/>
+<path d="M165 298q35 28 70 0q-35-10-70 0Z" fill="#c25a52"/>
+<path d="M170 300q30 12 60 0" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".85"/>
+<path d="M130 300c10 50 40 62 70 62s60-12 70-62" fill="none" stroke="#3a2418" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round" opacity=".5"/>
+<!-- headphones -->
+<path d="M82 215C70 70 130 10 200 10s130 60 118 205" fill="none" stroke="url(#phone)" stroke-width="16" stroke-linecap="round"/>
+<rect x="62" y="190" width="38" height="80" rx="18" fill="url(#phone)"/><rect x="300" y="190" width="38" height="80" rx="18" fill="url(#phone)"/>
+<rect x="66" y="212" width="8" height="36" rx="4" fill="url(#ring)"/><rect x="326" y="212" width="8" height="36" rx="4" fill="url(#ring)"/>
+</svg>
